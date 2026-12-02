@@ -1,0 +1,41 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+}
+
+.barra {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 24px;
+  background: #263238;
+  color: white;
+}
+
+.barra nav {
+  display: flex;
+  gap: 16px;
+}
+
+.barra a {
+  color: #80deea;
+  text-decoration: none;
+}
+
+.cartoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding: 24px;
+}
+
+.cartoes div {
+  flex: 1 1 200px;
+  padding: 16px;
+  background: #eceff1;
+  border-radius: 8px;
+}

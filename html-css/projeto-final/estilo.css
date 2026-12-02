@@ -1,0 +1,121 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  line-height: 1.6;
+  color: #263238;
+  background: #fafafa;
+}
+
+.topo {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 24px;
+  background: #3f51b5;
+  color: white;
+}
+
+.topo h1 {
+  margin: 0;
+}
+
+.topo nav {
+  display: flex;
+  gap: 16px;
+}
+
+.topo a {
+  color: white;
+  text-decoration: none;
+}
+
+.topo a:hover {
+  text-decoration: underline;
+}
+
+main {
+  max-width: 48rem;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+section {
+  margin-bottom: 32px;
+}
+
+.cartoes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+}
+
+.cartoes li {
+  padding: 16px;
+  text-align: center;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgb(0 0 0 / 15%);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 8px 12px;
+  border-bottom: 1px solid #cfd8dc;
+  text-align: left;
+}
+
+th {
+  background: #e8eaf6;
+}
+
+form {
+  display: grid;
+  gap: 8px;
+}
+
+input, textarea {
+  padding: 8px;
+  border: 1px solid #90a4ae;
+  border-radius: 6px;
+  font: inherit;
+}
+
+button {
+  justify-self: start;
+  padding: 10px 20px;
+  border: 0;
+  border-radius: 6px;
+  background: #3f51b5;
+  color: white;
+  font: inherit;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #303f9f;
+}
+
+.rodape {
+  padding: 16px;
+  text-align: center;
+  background: #eceff1;
+}
+
+@media (max-width: 600px) {
+  .topo {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

@@ -1,0 +1,37 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+}
+
+h1 {
+  color: #1a237e;
+}
+
+p {
+  color: #333;
+}
+
+.destaque {
+  background-color: yellow;
+  padding: 4px;
+}
+
+#unico {
+  color: crimson;
+  font-weight: bold;
+}
+
+/* O id vence a classe e a tag */
+p#unico.destaque {
+  border: 2px solid crimson;
+}
+
+nav a {
+  text-decoration: none;
+  color: teal;
+}
+
+nav a:hover {
+  color: orangered;
+  text-decoration: underline;
+}

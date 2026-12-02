@@ -1,0 +1,31 @@
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  font-size: 1.125rem;
+  line-height: 1.6;
+  background-color: #fffaf0;
+  color: #2b2b2b;
+  max-width: 40rem;
+  margin: 2rem auto;
+}
+
+h1 {
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  color: hsl(220 70% 35%);
+}
+
+.citacao {
+  font-style: italic;
+  color: #6a1b9a;
+  text-align: right;
+}
+
+.marca {
+  background-color: rgb(255 200 0 / 40%);
+  font-weight: 700;
+}
+
+.sublinhado {
+  text-decoration: underline wavy tomato;
+}
