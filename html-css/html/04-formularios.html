@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8">
+    <title>Formulários</title>
+  </head>
+  <body>
+    <h1>Formulário de contato</h1>
+
+    <form action="#" method="post">
+      <p>
+        <label for="nome">Nome:</label><br>
+        <input type="text" id="nome" name="nome" placeholder="Seu nome" required>
+      </p>
+      <p>
+        <label for="email">E-mail:</label><br>
+        <input type="email" id="email" name="email" required>
+      </p>
+      <p>
+        <label for="nasc">Data de nascimento:</label><br>
+        <input type="date" id="nasc" name="nasc">
+      </p>
+      <p>
+        Nível:<br>
+        <label><input type="radio" name="nivel" value="iniciante" checked> Iniciante</label>
+        <label><input type="radio" name="nivel" value="avancado"> Avançado</label>
+      </p>
+      <p>
+        Interesses:<br>
+        <label><input type="checkbox" name="interesse" value="html"> HTML</label>
+        <label><input type="checkbox" name="interesse" value="css"> CSS</label>
+      </p>
+      <p>
+        <label for="estado">Estado:</label><br>
+        <select id="estado" name="estado">
+          <option value="sp">São Paulo</option>
+          <option value="rj">Rio de Janeiro</option>
+          <option value="mg">Minas Gerais</option>
+        </select>
+      </p>
+      <p>
+        <label for="msg">Mensagem:</label><br>
+        <textarea id="msg" name="msg" rows="4" cols="40"></textarea>
+      </p>
+      <button type="submit">Enviar</button>
+    </form>
+  </body>
+</html>

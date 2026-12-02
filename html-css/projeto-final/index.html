@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Projeto final — Página pessoal</title>
+    <link rel="stylesheet" href="estilo.css">
+  </head>
+  <body>
+    <header class="topo">
+      <h1>Ana Souza</h1>
+      <nav>
+        <a href="#sobre">Sobre</a>
+        <a href="#interesses">Interesses</a>
+        <a href="#horarios">Horários</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="sobre">
+        <h2>Sobre mim</h2>
+        <p>Olá! Estou aprendendo <strong>HTML</strong> e <em>CSS</em> e esta é a minha página pessoal.</p>
+      </section>
+
+      <section id="interesses">
+        <h2>Interesses</h2>
+        <ul class="cartoes">
+          <li>Programação</li>
+          <li>Música</li>
+          <li>Fotografia</li>
+        </ul>
+      </section>
+
+      <section id="horarios">
+        <h2>Horários de estudo</h2>
+        <table>
+          <thead>
+            <tr><th>Dia</th><th>Assunto</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Segunda</td><td>HTML</td></tr>
+            <tr><td>Quarta</td><td>CSS</td></tr>
+            <tr><td>Sexta</td><td>Projeto</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section id="contato">
+        <h2>Contato</h2>
+        <form action="#" method="post">
+          <label for="nome">Nome</label>
+          <input type="text" id="nome" name="nome" required>
+          <label for="email">E-mail</label>
+          <input type="email" id="email" name="email" required>
+          <label for="msg">Mensagem</label>
+          <textarea id="msg" name="msg" rows="4"></textarea>
+          <button type="submit">Enviar</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="rodape">
+      <p>Feito com HTML e CSS.</p>
+    </footer>
+  </body>
+</html>

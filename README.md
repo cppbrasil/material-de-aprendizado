@@ -122,6 +122,8 @@ C
 - [Modern C](https://gustedt.gitlabpages.inria.fr/modern-c/) - [[Download]](https://inria.hal.science/hal-02383654v2/file/modernC.pdf)
 - [SEI CERT C Coding Standard - Rules for Developing Safe, Reliable, and Secure Systems](https://wiki.sei.cmu.edu/confluence/display/c/SEI+CERT+C+Coding+Standard) - [[Download]](https://resources.sei.cmu.edu/downloads/secure-coding/assets/sei-cert-c-coding-standard-2016-v01.pdf)
 
+### [Aprendendo HTML e CSS (curso prático em português)](html-css/README.md)
+
 ### [Livros Físicos (pagos)](livros.md)
 
 ### [Projetos, Exercícios e Tutoriais](projetos-exercicios-tutoriais.md)

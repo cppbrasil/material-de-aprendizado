@@ -1,0 +1,50 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 24px;
+}
+
+.galeria {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.galeria div {
+  padding: 32px 16px;
+  background: #c5cae9;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.galeria .largo {
+  grid-column: span 2;
+  background: #ffcc80;
+}
+
+.auto {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.auto div {
+  padding: 16px;
+  background: #b2dfdb;
+  border-radius: 8px;
+}
+
+@media (max-width: 600px) {
+  .galeria {
+    grid-template-columns: 1fr;
+  }
+
+  .galeria .largo {
+    grid-column: auto;
+  }
+}
